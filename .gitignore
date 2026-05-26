@@ -1,0 +1,15 @@
+# Ignore the large raw dataset (1.56 GB) which exceeds GitHub limits
+proptech_raw_dataset.csv
+
+# Ignore python caches and ipynb checkpoints
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+
+# Ignore Windows system files
+desktop.ini
+thumbs.db
+*.ini

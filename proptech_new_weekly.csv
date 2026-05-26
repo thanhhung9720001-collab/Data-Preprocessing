@@ -1,0 +1,6 @@
+price,area,num_rooms,condition,district,description,image_path,transaction_date,built_year,source
+2850000000.0,85.5,3.0,New,District 1,"Căn hộ cao cấp, view đẹp, gần trung tâm.",images/house_1001.jpg,2024-05-12,2015,API
+1720000000.0,62.0,2.0,Old,Binh Thanh,"Nhà nhỏ gọn, thoáng mát, phù hợp gia đình trẻ.",images/house_1002.jpg,2024-06-20,1995,JSON
+4100000000.0,120.0,4.0,New,District 7,"Biệt thự sân vườn, không gian xanh, an ninh 24/7.",images/house_1003.jpg,2024-07-05,2020,API
+2200000000.0,75.0,2.0,old,Phu Nhuan,"Vị trí đắc địa, giao thông thuận tiện, đầy đủ tiện ích.",images/house_1004.jpg,2024-08-15,2008,CSV
+3300000000.0,95.0,3.0,New,District 2,"Căn hộ mới bàn giao, nội thất cơ bản, giá tốt.",images/house_1005.jpg,2024-09-01,2022,API
